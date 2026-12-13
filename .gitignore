@@ -1,0 +1,9 @@
+.venv/
+.vscode/
+__pycache__/
+.pytest_cache/
+.pytest_tmp/
+mlruns/
+mlflow.db
+*.db-shm
+*.db-wal
