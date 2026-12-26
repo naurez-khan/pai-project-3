@@ -1,0 +1,20 @@
+{
+  "architecture": "CodeSimilarityMLP",
+  "loss_function": "BCEWithLogitsLoss",
+  "optimizer": "AdamW",
+  "best_params": {
+    "hidden_dim": 32,
+    "num_layers": 3,
+    "dropout": 0.4,
+    "lr": 0.0023628864184236428,
+    "weight_decay": 8.200518402245828e-05,
+    "batch_size": 64
+  },
+  "best_epoch": 12,
+  "n_trials": 12,
+  "best_val_roc_auc": 0.9816333087164595,
+  "best_val_f1": 0.9314487632508834,
+  "best_val_loss": 0.17487869414396665,
+  "mlflow_experiment": "code_similarity_pytorch",
+  "mlflow_best_run_id": "92c52ceafb8646879587c60b5d15555b"
+}
